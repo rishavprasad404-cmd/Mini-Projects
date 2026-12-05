@@ -57,14 +57,7 @@ https://github.com/rishavprasad404-cmd/Mini-Projects/blob/04f16d96dccfe0468eeff0
  
 ## ⚙️ How to Run
 
-1. **Clone the repository:**
-   ```bash
-git clone https://github.com/rishavprasad404-cmd!/Mini-Projects.git
-cd Mini-Projects
-  
-   ```
-
-2. **Run any project using Python:**
+1. **Run any project using Python:**
    ```bash
    python "1. Student Marks Calculator.py"
    python "2. Personal Profile Generator.py"
