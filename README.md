@@ -59,7 +59,7 @@ https://github.com/rishavprasad404-cmd/Mini-Projects/blob/04f16d96dccfe0468eeff0
 
 1. **Clone the repository:**
    ```bash
-git clone https://github.com/username/Mini-Projects.git
+git clone https://github.com/rishavprasad404-cmd!/Mini-Projects.git
 cd Mini-Projects
   
    ```
