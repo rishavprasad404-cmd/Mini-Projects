@@ -1,67 +1,84 @@
 # 🐍 Python Mini-Projects
 
-A collection of 4 beginner-friendly Python projects — simple, practical, and fun to learn
+A collection of **8 beginner-friendly Python projects** — simple, practical, and fun to learn!
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
-![PRs](https://img.shields.io/badge/PRs-Welcome-yellow)
-![Made](https://img.shields.io/badge/Made%20with-%F0%9F%92%9C-purple)
+![Python](https://shields.io)
+![License](https://shields.io)
+![PRs Welcome](https://shields.io)
 
-### ✨ About
-This repository contains small Python mini-projects built for learning and practice. Each project is self-contained, easy to run, and perfect for beginners to strengthen Python fundamentals like loops, conditionals, and input/output.
+---
 
-### 🚀 Features
-- Beginner-friendly & well commented code
-- Clean structure — each project in its own folder
-- Interactive command-line applications
-- Great for learning Python basics
+## ✨ About
+This repository contains small Python mini-projects built for learning and practice. Each project is self-contained, easy to run, and perfect for beginners to strengthen Python fundamentals like loops, conditionals, data structures, and input/output.
 
-### 📦 Projects Overview
+## 🚀 Features
+* **Beginner-Friendly:** Clean, readable, and well-commented code.
+* **Modular Structure:** Each project is self-contained and easy to navigate.
+* **Interactive:** Command-line applications with real-time user input.
+* **Core Concepts:** Covers variables, loops, lists, nested lists, tuples, and sets.
 
-| Day | Project | Description | Status |
-|-----|---------|-------------|--------|
-| Day 7 | Student Marks Calculator | Calculate total, average, grade from marks | ✅ |
-| Day 7 | Personal Profile Generator | Generate a formatted personal profile | ✅ |
-| Day 14 | ATM System | Simple ATM with balance check, deposit, withdraw | ✅ |
-| Day 14 | Multiplication Table | Generate multiplication table for any number | ✅ |
-| Day 24 | Smart Shopping Cart System | Manage Shopping Cart using List - Add, Insert, Remove, Count Slicing Sort & Copy | ✅ |
-| Day 24 | Student Result System using Nested Lists | Store the Marks in a Nested List print matrix, find student & subject marks, find highest marks | ✅ |
-| Day 28 | A Delivery Application to store coordinates using Tuple | Store the coordinates in  a Tuple, Use Tuple Unpacking to store these coordinates  into two separate variable and print its output | ✅ |
-| Day 28 | Online Learning Platform using Sets | Store students of Python & Cyber Security in Sets, find common, only Python, only Cyber Security & all students using intersection, difference & union | ✅ |
+---
 
-### 📸 Output Screenshots
-Put your images in `output/` folder and they will show here:
- ### 1. Student Marks Calculator
-https://github.com/rishavprasad404-cmd/Mini-Projects/blob/04f16d96dccfe0468eeff0eb359831bcef0d5bb3/Screenshot%20(1).png
+## 📦 Projects Overview
 
- ### 2. Personal Profile Generator
- https://github.com/rishavprasad404-cmd/Mini-Projects/blob/04f16d96dccfe0468eeff0eb359831bcef0d5bb3/Screenshot%20(2).png
+| Projects | Project | Description | Status |
+| :--- | :--- | :--- | :---: |
+| **Project 1** | **Student Marks Calculator** | Calculate total, average, and grade from subject marks. | ✅ |
+| **Project 2** | **Personal Profile Generator** | Generate a neatly formatted personal profile card. | ✅ |
+| **Project 3** | **ATM System** | Simple ATM simulation with balance check, deposit, and withdrawal. | ✅ |
+| **Project 4** | **Multiplication Table** | Generate a multiplication table for any given number. | ✅ |
+| **Project 5** | **Smart Shopping Cart System** | Manage a shopping cart using Lists (`append`, `insert`, `remove`, `count`, slicing, `sort`, and `copy`). | ✅ |
+| **Project 6** | **Student Result System** | Store marks in a Nested List, print a matrix, find student/subject marks, and identify highest scores. | ✅ |
+| **Project 7** | **Delivery App Coordinates** | Store coordinates in a Tuple, use Tuple Unpacking to assign two separate variables, and print the output. | ✅ |
+| **Project 8** | **Online Learning Platform** | Manage Python & Cyber Security students using Sets (`intersection`, `difference`, and `union`). | ✅ |
 
- ### 3. ATM System
- https://github.com/rishavprasad404-cmd/Mini-Projects/blob/04f16d96dccfe0468eeff0eb359831bcef0d5bb3/Screenshot%20(3).png
+---
 
- # 4. Multiplication Table
- https://github.com/rishavprasad404-cmd/Mini-Projects/blob/04f16d96dccfe0468eeff0eb359831bcef0d5bb3/Screenshot%20(4).png
+## ⚙️ How to Run
 
- # 5. Smart Shopping Cart System
- https://github.com/rishavprasad404-cmd/Mini-Projects/blob/faab0884b44664742f01e80a5f00eee023ed6163/Screenshot%20(5).png
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd Mini-Projects
+   ```
 
- # 6. Student Result System using Nested Lists
- https://github.com/rishavprasad404-cmd/Mini-Projects/blob/9753629b5ed1d6b43f0e325a6ff84fe9918b59f5/Screenshot%20(6).png
- 
- # 7. A Delivery Application to store the coordinates using Tuples
- https://github.com/rishavprasad404-cmd/Mini-Projects/blob/412070b219f44579b6686a209d572359a708fcab/Screenshot%20(7).png
+2. **Run any project using Python:**
+   ```bash
+   python "1. Student Marks Calculator.py"
+   python "2. Personal Profile Generator.py"
+   python "3. ATM System.py"
+   python "4. Multiplication Table.py"
+   python "5. Smart Shopping Cart System.py"
+   python "6. Student Result System using Nested Lists.py"
+   python "7. A Delivery Application to store the coordinates using Tuples.py"
+   python "8. Online Learning Platform using Sets.py"
+   ```
+   *(Note: Ensure your local `.py` filenames do not have extra spaces before the `.py` extension so these commands run smoothly.)*
 
- # 8. A Online Learning Platform using Sets
- https://github.com/rishavprasad404-cmd/Mini-Projects/blob/e8219e5e7c383aec091d16960f0323d7f25d92e9/Screenshot%20(8).png
- 
-### ⚙️ How to Run
-```bash
-python "1. Student Marks Calculator.py"
-python "2. Personal Profile Generator .py"
-python "3. ATM System .py"
-python "4. Multiplication Table .py"
-python "5. Smart Shopping Cart System .py"
-python "6. Student Result System using Nested Lists .py"
-python "7. A Delivery Application to store the coordinates using Tuples .py"
-python "8.  Online Learning Platform using Sets .py"
+---
+
+## 📸 Output Screenshots
+
+### 1. Student Marks Calculator
+![Student Marks Calculator](https://github.com)
+
+### 2. Personal Profile Generator
+![Personal Profile Generator](https://github.com)
+
+### 3. ATM System
+![ATM System](https://github.com)
+
+### 4. Multiplication Table
+![Multiplication Table](https://github.com)
+
+### 5. Smart Shopping Cart System
+![Smart Shopping Cart System](https://github.com)
+
+### 6. Student Result System using Nested Lists
+![Student Result System](https://github.com)
+
+### 7. Delivery Application using Tuples
+![Delivery Application](https://github.com)
+
+### 8. Online Learning Platform using Sets
+![Online Learning Platform](https://github.com)
