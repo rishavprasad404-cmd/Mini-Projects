@@ -59,8 +59,9 @@ https://github.com/rishavprasad404-cmd/Mini-Projects/blob/04f16d96dccfe0468eeff0
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd Mini-Projects
+git clone https://github.com/username/Mini-Projects.git
+cd Mini-Projects
+  
    ```
 
 2. **Run any project using Python:**
